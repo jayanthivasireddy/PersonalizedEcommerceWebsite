@@ -1,0 +1,114 @@
+.outfit-recommender {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .outfit-recommender h2 {
+    color: #ff3f6c;
+    margin-bottom: 0.5rem;
+  }
+  
+  .season-selector {
+    display: flex;
+    gap: 1rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+  }
+  
+  .season-btn {
+    padding: 0.5rem 1rem;
+    background-color: white;
+    border: 2px solid #ff3f6c;
+    color: #ff3f6c;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  .season-btn:hover,
+  .season-btn.active {
+    background-color: #ff3f6c;
+    color: white;
+  }
+  
+  .outfits-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  
+  .outfit-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .outfit-card h3 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .outfit-items {
+    margin: 1rem 0;
+  }
+  
+  .outfit-item {
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px dashed #eee;
+  }
+  
+  .item-category {
+    font-weight: 600;
+    margin-right: 0.5rem;
+    color: #555;
+  }
+  
+  .item-name {
+    color: #333;
+  }
+  
+  .add-to-cart-btn {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #ff3f6c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .add-to-cart-btn:hover {
+    background-color: #e0355a;
+  }
+  
+  .loading,
+  .no-outfits {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+  }
+  
+  .error-message {
+    color: #d32f2f;
+    background-color: #ffebee;
+    padding: 1rem;
+    border-radius: 4px;
+    margin: 1rem 0;
+    text-align: center;
+  }
+  
+  @media (max-width: 768px) {
+    .outfits-container {
+      grid-template-columns: 1fr;
+    }
+  }
